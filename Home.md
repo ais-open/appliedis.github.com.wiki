@@ -3,7 +3,9 @@ Welcome to the appliedis.github.com wiki!
 18F Open Source Repo Guidelines
 https://pages.18f.gov/open-source-guide/
 
-Types of AIS Repos:
+## Possible Types of AIS Repos:
+
+**Internal Products:**  Private with a small team of contributors. Published for internal production use (e.g. AIS Internet site).
 
 **Published Products:**  Typically private with small team of contributors. Published as a SaaS or to a Store.
 
