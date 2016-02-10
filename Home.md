@@ -7,7 +7,7 @@ Types of AIS Repos:
 
 Published Products:  Typically private with small team of contributors. Published as a SaaS or to a Store.
 
-Research and Development
+****Research and Development
 * Marketing Assets:  Typically public. Possibly read-only. IP supporting a blog, webinar, video, etc.
 * Investment Projects:  May be public or private. Possibly read-only. IP created as part of an AIS funded initiative to illustrate the potential of a technology, usually for lead generation. May be in conjunction with a client.
 * Readiness Projects: Typically private. Assuming a larger team of contributors. IP created to educate AIS staff on a potential technology.
